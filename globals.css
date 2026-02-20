@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0B0E14] text-white font-sans;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-[#0D1017]/70 backdrop-blur-[24px] border border-white/6 shadow-[0_20px_50px_-12px_rgba(0,0,0,0.5)];
+  }
+  
+  .glass-card-hover {
+    @apply transition-all duration-400 cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  
+  .glass-card-hover:hover {
+    @apply bg-white/5 border-white/12 -translate-y-0.5;
+  }
+}
